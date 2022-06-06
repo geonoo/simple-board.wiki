@@ -12,3 +12,5 @@
 | 댓글 작성     | POST | /api/comment | Comment | Comment               |
 | 댓글 수정     | PUT  | /api/comment/{id} | Comment | Comment               |
 | 댓글 삭제     | DELETE | /api/comment/{id} | -    | id                    |
+
+https://mud-shrine-dbe.notion.site/Spring-1ab42003a8c549b89109b34d1c9af2ef
